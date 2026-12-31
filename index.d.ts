@@ -205,8 +205,8 @@ export declare class WordOrb {
   feedback(word: string, vote: 1 | -1, correction?: string): Promise<FeedbackResult>;
 
   /**
-   * Run a Kelly Certified compliance audit on a word list.
-   * Free for everyone — audit your agent's vocabulary for ethics, inclusivity, and age-appropriateness.
+   * Run an audit on a word list.
+   * Checks the words your agent uses for inclusivity and age-appropriateness.
    * @param email - Your email (required for report delivery)
    * @param words - Array of words your agent uses
    * @returns Detailed compliance report with grade, findings, and gaps
@@ -219,7 +219,7 @@ export declare class WordOrb {
   audit(email: string, words: string[]): Promise<AuditResult>;
 
   /**
-   * Sign up for a free API key. 50 lookups per day.
+   * Sign up for an API key.
    * @param email - Your email address
    * @returns API key and quickstart code snippets
    * @example

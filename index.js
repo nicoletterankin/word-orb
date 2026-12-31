@@ -34,7 +34,7 @@ class WordOrb {
     return this._fetch('/api/feedback', { method: 'POST', body: { word, vote, correction } });
   }
 
-  /** Run a Kelly Certified compliance audit on a word list. */
+  /** Run an audit on a word list. */
   audit(email, words) {
     return this._fetch('/api/audit', { method: 'POST', body: { email, words } });
   }

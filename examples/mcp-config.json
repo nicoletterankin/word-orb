@@ -1,8 +1,10 @@
 {
   "mcpServers": {
-    "orb-platform": {
-      "url": "https://mcp.thedailylesson.com/mcp",
-      "description": "Orb Platform — 19 MCP tools for dictionary, lessons, quizzes, and knowledge graph"
+    "word-orb": {
+      "url": "https://wordorb.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer wo_YOUR_KEY"
+      }
     }
   }
 }
